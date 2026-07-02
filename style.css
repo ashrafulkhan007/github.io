@@ -1,0 +1,107 @@
+/* --- Reset & Base Styles --- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { 
+    background-color: #0b1120; 
+    color: #e2e8f0; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.6;
+}
+
+/* --- Navigation --- */
+.navbar { 
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 5%; background: rgba(11, 17, 32, 0.95);
+    position: fixed; top: 0; width: 100%; z-index: 100;
+}
+.nav-links { display: flex; list-style: none; gap: 25px; }
+.nav-links a { color: #e2e8f0; text-decoration: none; font-weight: 600; }
+
+/* --- Hero Section --- */
+.hero-section { 
+    height: 100vh; display: flex; flex-direction: column; 
+    justify-content: center; align-items: center; text-align: center;
+}
+.profile-pic { 
+    width: 200px; height: 200px; border-radius: 50%; 
+    border: 4px solid #38bdf8; margin-bottom: 20px; object-fit: cover;
+}
+.btn-primary { 
+    background: #38bdf8; color: #0b1120; padding: 12px 25px; 
+    border-radius: 5px; text-decoration: none; font-weight: bold; 
+}
+
+/* --- Section Layouts --- */
+section { padding: 80px 10%; }
+h2 { color: #38bdf8; margin-bottom: 30px; border-bottom: 2px solid #1e293b; padding-bottom: 10px; }
+
+/* --- Professional Experience Cards --- */
+.experience-card { 
+    background: #1e293b; padding: 25px; border-radius: 8px; margin-bottom: 20px; 
+}
+.company { color: #94a3b8; font-style: italic; }
+
+/* --- Skills Grid --- */
+.skills-grid { 
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; 
+}
+.skill-tag { 
+    background: #334155; padding: 10px; text-align: center; 
+    border-radius: 4px; border: 1px solid #475569;
+}
+
+/* --- Particles --- */
+#particles-js { position: fixed; width: 100%; height: 100%; z-index: -1; }
+
+/* --- Professional Card Styling --- */
+.experience-card, .project-card {
+    background: #111827; /* Darker than body for contrast */
+    border: 1px solid #1e293b;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 25px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.experience-card:hover {
+    border-color: #38bdf8;
+    transform: translateY(-5px);
+}
+
+.experience-card h3 {
+    color: #f1f5f9;
+    font-size: 1.25rem;
+    margin-bottom: 5px;
+}
+
+.experience-card .company {
+    color: #38bdf8;
+    font-weight: 600;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.experience-card ul {
+    padding-left: 20px;
+    color: #94a3b8;
+}
+
+.experience-card li {
+    margin-bottom: 8px;
+}
+
+/* --- Skills Grid Layout --- */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+}
+
+.skill-tag {
+    background: #1e293b;
+    color: #38bdf8;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 500;
+    border: 1px solid #334155;
+}
